@@ -1,0 +1,62 @@
+{
+  "targets": {
+    "tv": {
+      "simultaneous": 3,
+      "max_delay": 12
+    },
+    "web": {
+      "simultaneous": 2,
+      "max_delay": 7
+    }
+  },
+  "routes": [
+    [
+      "A",
+      "I",
+      "g1"
+    ],
+    [
+      "B",
+      "I",
+      "g2"
+    ]
+  ],
+  "returns": [
+    [
+      "tv",
+      "g1",
+      1,
+      "audio"
+    ],
+    [
+      "tv",
+      "g2",
+      2,
+      "video"
+    ],
+    [
+      "web",
+      "g1",
+      1,
+      "both"
+    ],
+    [
+      "tv",
+      "g2",
+      2,
+      "confirmed"
+    ]
+  ],
+  "leases": [
+    [
+      "interpret",
+      "tv",
+      "live"
+    ],
+    [
+      "interpret",
+      "web",
+      "live"
+    ]
+  ]
+}

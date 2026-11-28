@@ -1,0 +1,4 @@
+source A live audio(2) latency 3
+source B replay audio(2) latency 1
+source I live audio(1) latency 4
+route news = group(A,I) fallback B
