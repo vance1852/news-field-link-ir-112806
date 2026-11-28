@@ -58,5 +58,33 @@
       "web",
       "live"
     ]
-  ]
+  ],
+  "conversions": [
+    {
+      "from": "audio(2)",
+      "to": "audio(1)",
+      "delay": 2,
+      "drops": [
+        "right"
+      ]
+    },
+    {
+      "from": "audio(1)",
+      "to": "audio(2)",
+      "delay": 5,
+      "drops": []
+    }
+  ],
+  "targetInputs": {
+    "tv": {
+      "mode": "live",
+      "main": "audio(2)",
+      "interpret": "audio(2)"
+    },
+    "web": {
+      "mode": "live",
+      "main": "audio(1)",
+      "interpret": "audio(1)"
+    }
+  }
 }
